@@ -1,0 +1,30 @@
+.venv/
+.pio-core/
+.pio/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+.env
+logs/
+events/
+models/*.rknn
+models/*.onnx
+firmware/.pio/
+.vscode/.ropeproject/
+**/*.egg-info/
+# The contest notice contains a private QQ group QR code.
+problem_files/*.jpg
+# The ZIP duplicates the individual source and media files committed above.
+交付/*.zip
+交付/.review-frames/
+交付/*.mp4
+!交付/Sentinel-X_宣传片与网页实操演示_配乐合辑.mp4
+memoryskill.md
+

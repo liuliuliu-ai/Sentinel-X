@@ -1,0 +1,63 @@
+[build-system]
+requires = ["setuptools>=75", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sentinel-x-edge"
+version = "0.2.0"
+description = "Edge runtime and protocol tools for Sentinel-X"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "fastapi>=0.115,<1",
+  "numpy>=1.26.4,<2",
+  "opencv-python-headless>=4.10,<4.12",
+  "pydantic>=2.10,<3",
+  "pydantic-settings>=2.6,<3",
+  "python-can>=4.5,<5",
+  "pyserial>=3.5,<4",
+  "PyYAML>=6,<7",
+  "uvicorn[standard]>=0.32,<1",
+]
+
+[project.optional-dependencies]
+dev = [
+  "httpx>=0.28,<1",
+  "mypy>=1.13,<2",
+  "pytest>=8.3,<9",
+  "pytest-cov>=6,<8",
+  "ruff>=0.8,<1",
+]
+firmware = [
+  "platformio>=6.1,<7",
+]
+
+[project.scripts]
+sentinel-x = "sentinel_x.__main__:main"
+
+[tool.setuptools]
+package-dir = {"" = "software/edge/src"}
+
+[tool.setuptools.packages.find]
+where = ["software/edge/src"]
+
+[tool.pytest.ini_options]
+testpaths = ["software/edge/tests"]
+pythonpath = ["software/edge/src"]
+addopts = "-ra --strict-markers -p no:cacheprovider"
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+src = ["software/edge/src", "software/edge/tests"]
+extend-exclude = ["software/edge/src/sentinel_x/generated_protocol.py"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+packages = ["sentinel_x"]
+mypy_path = "software/edge/src"
+

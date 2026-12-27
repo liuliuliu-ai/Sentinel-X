@@ -1,0 +1,70 @@
+{
+  "project": "Sentinel-X",
+  "accessed_at": "2026-12-26",
+  "purpose": "记录方案中关键器件和软件能力的官方来源；性能目标与官方规格分开管理。",
+  "sources": [
+    {
+      "id": "rockchip_rk3588",
+      "name": "Rockchip RK3588 product information",
+      "publisher": "Rockchip",
+      "url": "https://www.rock-chips.com/a/en/products/RK35_Series/2022/0926/1660.html",
+      "access_method": "official_web_page",
+      "used_for": ["CPU/NPU platform capability", "multimedia interfaces"],
+      "license_or_terms": "Official product information; verify module vendor implementation separately."
+    },
+    {
+      "id": "rknn_toolkit2",
+      "name": "RKNN-Toolkit2",
+      "publisher": "Rockchip AI open-source team",
+      "url": "https://github.com/airockchip/rknn-toolkit2",
+      "access_method": "official_github_repository",
+      "used_for": ["model conversion", "quantization", "NPU deployment"],
+      "license_or_terms": "See repository license and release notes."
+    },
+    {
+      "id": "st_stm32g4",
+      "name": "STM32G4 Series",
+      "publisher": "STMicroelectronics",
+      "url": "https://www.st.com/en/microcontrollers-microprocessors/stm32g4-series.html",
+      "access_method": "official_web_page",
+      "used_for": ["real-time controller selection", "Cortex-M4 performance", "FDCAN and analog peripherals"],
+      "license_or_terms": "Official product information."
+    },
+    {
+      "id": "melexis_mlx90640",
+      "name": "MLX90640 32x24 IR array",
+      "publisher": "Melexis",
+      "url": "https://www.melexis.com/en/product/MLX90640/Far-Infrared-Thermal-Sensor-Array",
+      "access_method": "official_web_page",
+      "used_for": ["thermal array resolution", "field-of-view options", "I2C thermal sensing"],
+      "license_or_terms": "Official product information."
+    },
+    {
+      "id": "bosch_bme688",
+      "name": "BME688 gas sensor with AI",
+      "publisher": "Bosch Sensortec",
+      "url": "https://www.bosch-sensortec.com/products/environmental-sensors/gas-sensors/bme688/",
+      "access_method": "official_web_page",
+      "used_for": ["VOC/gas trend sensing", "temperature/humidity/pressure sensing"],
+      "license_or_terms": "Official product information; not treated as a certified safety gas detector."
+    },
+    {
+      "id": "freertos_docs",
+      "name": "FreeRTOS documentation",
+      "publisher": "FreeRTOS",
+      "url": "https://www.freertos.org/Documentation/00-Overview",
+      "access_method": "official_documentation",
+      "used_for": ["MCU task scheduling", "watchdog-friendly real-time design"],
+      "license_or_terms": "See FreeRTOS documentation and kernel license."
+    },
+    {
+      "id": "mqtt_v5",
+      "name": "MQTT Version 5.0 specification",
+      "publisher": "OASIS",
+      "url": "https://docs.oasis-open.org/mqtt/mqtt/v5.0/mqtt-v5.0.html",
+      "access_method": "official_standard",
+      "used_for": ["northbound event messaging", "QoS and retained state design"],
+      "license_or_terms": "OASIS specification terms apply."
+    }
+  ]
+}

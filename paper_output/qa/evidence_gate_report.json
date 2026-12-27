@@ -1,0 +1,70 @@
+{
+  "checkpoint_id": "sentinel-x-design-gate-v3",
+  "audited_at": "2026-12-26",
+  "scope": "competition engineering design and implementation plan",
+  "status": "PASS",
+  "score": 94,
+  "dimensions": [
+    {
+      "name": "competition_requirement_coverage",
+      "score": 20,
+      "max": 20,
+      "finding": "The seven required submission content areas, source/BOM expectations, video, architecture, code and hardware evidence are explicitly mapped."
+    },
+    {
+      "name": "innovation_and_differentiation",
+      "score": 19,
+      "max": 20,
+      "finding": "Five innovations are defined against baselines and each has a measurable evidence plan; novelty claims are bounded."
+    },
+    {
+      "name": "engineering_feasibility",
+      "score": 18,
+      "max": 20,
+      "finding": "The preferred platform, fallback choices, stop conditions, optional PCB and eight-week plan are feasible, subject to actual part availability and team skill."
+    },
+    {
+      "name": "hardware_software_ai_closed_loop",
+      "score": 19,
+      "max": 20,
+      "finding": "Sensor, MCU, AI SoC, CAN-FD, state machine, active sensing, actuator arbitration, UI and logging form a complete loop."
+    },
+    {
+      "name": "verification_and_evidence",
+      "score": 18,
+      "max": 20,
+      "finding": "Fifteen acceptance tests include AI, fusion, latency, power, reliability, privacy, reboot and demonstration evidence."
+    }
+  ],
+  "failures": [],
+  "warnings": [
+    {
+      "issue": "No implementation results exist yet.",
+      "impact": "Targets cannot be presented as achieved metrics.",
+      "required_action": "Replace targets with measured values only after executing the frozen acceptance matrix."
+    },
+    {
+      "issue": "The exact competition group is not known.",
+      "impact": "Packaging, eligibility or group-specific requirements may differ.",
+      "required_action": "Verify the registered group and current portal rules before submission."
+    },
+    {
+      "issue": "The screenshot lists the national submission date as 2026-12-27.",
+      "impact": "The full eight-week plan cannot be completed before that date.",
+      "required_action": "If already registered and submitting now, use the 24-hour honest MVP route."
+    },
+    {
+      "issue": "Board-level interfaces, thermal behavior and prices vary by vendor.",
+      "impact": "The selected development board may require protocol or mechanical changes.",
+      "required_action": "Verify the exact board schematic, Linux image, available buses and purchase price before freezing hardware."
+    }
+  ],
+  "corrections_made_during_audit": [
+    "Rewrote the validator as ASCII-only PowerShell for Windows PowerShell 5.1 compatibility.",
+    "Corrected the BOM total from 2980 CNY to 3060 CNY and added automatic arithmetic validation.",
+    "Added an exact-date 24-hour submission route because the provided brief lists 2026-12-27 as the national submission date.",
+    "Separated official component capabilities, project assumptions and verification requirements.",
+    "Bounded BME688, thermal sensing and safety claims to avoid certification or medical overstatement."
+  ],
+  "gate_decision": "The design package is approved for implementation or honest MVP submission. It is not approved to claim completed performance results until real test evidence is added."
+}

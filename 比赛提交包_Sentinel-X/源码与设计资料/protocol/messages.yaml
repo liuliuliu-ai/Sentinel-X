@@ -1,0 +1,90 @@
+protocol_version: 9
+messages:
+  SAFETY_STATE:
+    can_id: 0x080
+    direction: mcu_to_ai
+    fields:
+      - {name: state, type: u8}
+      - {name: capability_level, type: u8}
+      - {name: interlock_bits, type: u16}
+      - {name: output_bits, type: u16}
+      - {name: local_risk_permille, type: u16}
+      - {name: uptime_100ms, type: u32}
+  AI_HEARTBEAT:
+    can_id: 0x090
+    direction: ai_to_mcu
+    fields:
+      - {name: mode, type: u8}
+      - {name: health_bits, type: u16}
+      - {name: uptime_100ms, type: u32}
+      - {name: model_version, type: u32}
+  ACTION_PROPOSAL:
+    can_id: 0x100
+    direction: ai_to_mcu
+    fields:
+      - {name: proposal_id, type: u16}
+      - {name: action_bits, type: u16}
+      - {name: risk_ai_permille, type: u16}
+      - {name: required_state_mask, type: u8}
+      - {name: ttl_100ms, type: u8}
+      - {name: evidence_mask, type: u16}
+      - {name: model_version, type: u32}
+  ACTION_RESULT:
+    can_id: 0x110
+    direction: mcu_to_ai
+    fields:
+      - {name: proposal_id, type: u16}
+      - {name: accepted_action_bits, type: u16}
+      - {name: reject_reason, type: u8}
+      - {name: resulting_state, type: u8}
+  THERMAL_FEATURE:
+    can_id: 0x180
+    direction: mcu_to_ai
+    fields:
+      - {name: max_temp_centi, type: i16}
+      - {name: ambient_centi, type: i16}
+      - {name: rise_centi_per_s, type: i16}
+      - {name: hot_area_permille, type: u16}
+      - {name: centroid_x, type: u16}
+      - {name: centroid_y, type: u16}
+      - {name: quality, type: u8}
+      - {name: sensor_status, type: u8}
+  ENV_FEATURE:
+    can_id: 0x190
+    direction: mcu_to_ai
+    fields:
+      - {name: temperature_centi, type: i16}
+      - {name: humidity_centi, type: u16}
+      - {name: gas_index, type: u16}
+      - {name: gas_slope, type: i16}
+      - {name: smoke_level, type: u16}
+      - {name: quality, type: u8}
+      - {name: sensor_status, type: u8}
+  DEVICE_HEALTH:
+    can_id: 0x1A0
+    direction: mcu_to_ai
+    fields:
+      - {name: capability_level, type: u8}
+      - {name: sensor_health_bits, type: u16}
+      - {name: actuator_health_bits, type: u16}
+      - {name: supply_mv, type: u16}
+      - {name: board_temp_centi, type: i16}
+  ACTIVE_SCAN_CMD:
+    can_id: 0x200
+    direction: ai_to_mcu
+    fields:
+      - {name: command_id, type: u16}
+      - {name: pan_centi_deg, type: i16}
+      - {name: tilt_centi_deg, type: i16}
+      - {name: settle_time_ms, type: u16}
+      - {name: ttl_100ms, type: u8}
+  PTZ_STATUS:
+    can_id: 0x210
+    direction: mcu_to_ai
+    fields:
+      - {name: command_id, type: u16}
+      - {name: pan_centi_deg, type: i16}
+      - {name: tilt_centi_deg, type: i16}
+      - {name: motion_state, type: u8}
+      - {name: fault_bits, type: u16}
+

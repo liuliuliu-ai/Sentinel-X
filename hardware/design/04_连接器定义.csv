@@ -1,0 +1,47 @@
+connector,pin,net,voltage,max_current,direction,purpose
+J1_PWR,1,12V_IN,12V,5A,input,Main low-voltage supply
+J1_PWR,2,GND_PWR,0V,5A,return,Main power return
+J_SERVO_PWR,1,5V_SERVO_IN,5V,3A,input,Dedicated servo supply input
+J_SERVO_PWR,2,GND_SERVO,0V,3A,return,Dedicated servo supply return
+J_TH,1,3V3_MCU,3.3V,150mA,output,Thermal module power
+J_TH,2,GND_MCU,0V,150mA,return,Thermal module ground
+J_TH,3,THERMAL_SCL,3.3V,logic,output,I2C2 clock
+J_TH,4,THERMAL_SDA,3.3V,logic,bidirectional,I2C2 data
+J_TH,5,THERMAL_INT_RES,3.3V,logic,input,Reserved interrupt
+J_ENV,1,3V3_MCU,3.3V,100mA,output,Environment module power
+J_ENV,2,GND_MCU,0V,100mA,return,Environment module ground
+J_ENV,3,ENV_SCL,3.3V,logic,output,I2C3 clock
+J_ENV,4,ENV_SDA,3.3V,logic,bidirectional,I2C3 data
+J_ENV,5,ENV_INT,3.3V,logic,input,Optional interrupt
+J_SMOKE,1,5V_SYS,5V,300mA,output,Smoke module power
+J_SMOKE,2,GND_MCU,0V,300mA,return,Smoke module ground
+J_SMOKE,3,SMOKE_ADC,0-3.3V,logic,input,Conditioned analog output
+J_SMOKE,4,SMOKE_DIN,3.3V,logic,input,Optional digital output
+J_MIC,1,3V3_MCU,3.3V,100mA,output,Microphone envelope module
+J_MIC,2,GND_MCU,0V,100mA,return,Microphone ground
+J_MIC,3,MIC_ENV_ADC,0-3.3V,logic,input,Envelope signal
+J_CAN,1,CANH,bus,logic,bidirectional,Isolated CAN high
+J_CAN,2,CANL,bus,logic,bidirectional,Isolated CAN low
+J_CAN,3,SHIELD,chassis,0A,shield,Cable shield only
+J_SERVO_PAN,1,5V_SERVO,5V,1.5A,output,Pan servo power
+J_SERVO_PAN,2,GND_SERVO,0V,1.5A,return,Pan servo return
+J_SERVO_PAN,3,SERVO_PAN_PWM,3.3V,logic,output,Pan control
+J_SERVO_TILT,1,5V_SERVO,5V,1.5A,output,Tilt servo power
+J_SERVO_TILT,2,GND_SERVO,0V,1.5A,return,Tilt servo return
+J_SERVO_TILT,3,SERVO_TILT_PWM,3.3V,logic,output,Tilt control
+J_FAN,1,12V_ACT,12V,2A,output,Fan positive
+J_FAN,2,FAN_LOW_SIDE,switched,2A,return,Fan MOSFET drain
+J_PUMP,1,12V_ACT,12V,2A,output,Pump positive
+J_PUMP,2,PUMP_LOW_SIDE,switched,2A,return,Pump MOSFET drain
+J_ESTOP,1,3V3_SAFE,3.3V,logic,output,Normally closed loop source
+J_ESTOP,2,ESTOP_NC,3.3V,logic,input,Normally closed return
+J_UART,1,3V3_MCU,3.3V,100mA,output,Debug adapter reference
+J_UART,2,GND_MCU,0V,100mA,return,Debug ground
+J_UART,3,DEBUG_TX,3.3V,logic,output,MCU transmit
+J_UART,4,DEBUG_RX,3.3V,logic,input,MCU receive
+J_SWD,1,3V3_MCU,3.3V,100mA,reference,Target reference
+J_SWD,2,SWDIO,3.3V,logic,bidirectional,SWD data
+J_SWD,3,GND_MCU,0V,100mA,return,Ground
+J_SWD,4,SWCLK,3.3V,logic,input,SWD clock
+J_SWD,5,NRST,3.3V,logic,input,Target reset
+J_SWD,6,SWO_RES,3.3V,logic,output,Reserved trace output

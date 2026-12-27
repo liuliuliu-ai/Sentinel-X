@@ -1,0 +1,27 @@
+ref_group,description,recommended_part,qty,critical,substitution_rule
+U1,MCU,STM32G474RET6,1,yes,Same package and verified pin-compatible G4 only
+U2,3.3V LDO,AP2112K-3.3,1,yes,>=500mA low-noise LDO with stable ceramic caps
+U3,CAN-FD digital isolator,ISO1042DW,1,yes,Must support CAN-FD and 3.3V logic side
+PS1,Isolated 5V DC-DC,B0505S-1W,1,yes,5V input/output >=1kV isolation
+U4,Actuator AND gate,74LVC2G08,1,yes,3.3V logic dual AND
+U5,Servo power load switch,5V high-side switch >=3A,1,yes,Must default off and tolerate servo inrush
+Q1,Reverse-polarity P-MOS,30V low-Rds P-channel MOSFET,1,yes,Size for 5A input
+Q2-Q3,Actuator low-side MOSFET,AO3400A or lower-Rds 30V MOSFET,2,yes,Upgrade if measured stall current >1A
+Q4,Buzzer driver,2N7002 or S8050,1,no,Match active buzzer current
+D1,Input TVS,SMBJ18A,1,yes,Unidirectional for 12V DC input
+D2,CAN TVS,SM24CANB or equivalent,1,yes,Low-capacitance CAN protection
+D3-D4,Flyback diodes,SS34,2,yes,Rated above load current and voltage
+L1,CAN common-mode choke,CAN-FD qualified common-mode choke,1,no,May DNP for short bench cable
+Y1,HSE crystal,16MHz 10ppm,1,yes,Select load capacitors from actual CL
+R_TERM,CAN termination,120R 1% 0.25W,1,yes,Enable using jumper or switch
+R_I2C_TH,Thermal I2C pull-ups,2.2k 1%,2,no,Tune from measured rise time
+R_I2C_ENV,Environment I2C pull-ups,4.7k 1%,2,no,Tune from measured rise time
+R_GATE,MOSFET gate series,100R,3,no,One per controlled MOSFET
+R_GPD,MOSFET gate pulldown,100k,3,yes,Guarantees default off
+C_BULK_12V,12V bulk capacitor,470uF 25V low-ESR,1,yes,Place near actuator split
+C_SERVO,Servo bulk capacitor,470uF 10V low-ESR,1,yes,Place at connectors
+C_DECOUPLE,MCU and IC decoupling,100nF X7R,16,yes,One at each supply pin/group
+F1,Main fuse,5A fuse or resettable fuse,1,yes,Place immediately after input
+F2-F3,Actuator branch fuses,2A fuse or resettable fuse,2,yes,One per fan/pump branch
+J_SET,Connectors,Locking keyed connectors,1,yes,Follow connector definition CSV
+TP_SET,Test points,Power and critical signal loops,1,no,12V/5V/3V3/ISO/GND/CAN/NRST

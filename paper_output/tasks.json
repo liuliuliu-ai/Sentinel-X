@@ -1,0 +1,56 @@
+{
+  "project": "Sentinel-X",
+  "generated_at": "2026-12-26",
+  "source_brief": "problem_files/brief.md",
+  "status": "complete_for_design_stage",
+  "tasks": [
+    {
+      "id": "D1",
+      "deliverable": "项目详情及使用方式",
+      "evidence": ["docs/01_智哨_Sentinel-X_完整设计方案.md#0-项目决策摘要", "docs/01_智哨_Sentinel-X_完整设计方案.md#13-竞赛演示脚本"],
+      "acceptance": "应用问题、用户流程、操作步骤和边界清楚"
+    },
+    {
+      "id": "D2",
+      "deliverable": "项目亮点与创新点",
+      "evidence": ["docs/01_智哨_Sentinel-X_完整设计方案.md#3-创新设计", "docs/02_创新点与答辩策略.md"],
+      "acceptance": "每项创新均有基线、改进机制和量化证据计划"
+    },
+    {
+      "id": "D3",
+      "deliverable": "AIoT 技术应用概述",
+      "evidence": ["docs/01_智哨_Sentinel-X_完整设计方案.md#2-系统总体架构", "docs/03_接口与通信协议.md"],
+      "acceptance": "传感、通信、推理、控制和联网闭环完整"
+    },
+    {
+      "id": "D4",
+      "deliverable": "关键技术说明",
+      "evidence": ["docs/01_智哨_Sentinel-X_完整设计方案.md#4-硬件方案", "docs/01_智哨_Sentinel-X_完整设计方案.md#5-软件架构", "docs/01_智哨_Sentinel-X_完整设计方案.md#6-AI-与数据方案"],
+      "acceptance": "双域、融合、主动感知、状态机和协议可实施"
+    },
+    {
+      "id": "D5",
+      "deliverable": "图片、截图与硬件设计资料",
+      "evidence": ["hardware/BOM.csv", "docs/01_智哨_Sentinel-X_完整设计方案.md#14-作品提交映射"],
+      "acceptance": "实施阶段补齐实物、PCB、UI、热图和曲线，当前已定义清单"
+    },
+    {
+      "id": "D6",
+      "deliverable": "项目设计与开发说明",
+      "evidence": ["docs/04_实施排期与任务分工.md", "tests/acceptance_matrix.csv"],
+      "acceptance": "8 周里程碑、角色、冻结点和完成定义明确"
+    },
+    {
+      "id": "D7",
+      "deliverable": "优化说明与演示视频",
+      "evidence": ["docs/01_智哨_Sentinel-X_完整设计方案.md#9-测试与证据", "docs/02_创新点与答辩策略.md"],
+      "acceptance": "优化必须由消融、延迟、功耗、稳定性和故障注入支撑"
+    },
+    {
+      "id": "D8",
+      "deliverable": "源码、BOM 和合规",
+      "evidence": ["README.md", "hardware/BOM.csv", "crawled_data/sources.json"],
+      "acceptance": "后续实现需补源码、构建说明、模型卡、数据卡和许可证"
+    }
+  ]
+}

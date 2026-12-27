@@ -1,0 +1,30 @@
+signal,port_pin,peripheral,af_or_mode,voltage_domain,direction,connector,notes
+FDCAN1_RX,PA11,FDCAN1,AF9,3V3_MCU,input,J_CAN_LOGIC,Connect to ISO1042 RXD
+FDCAN1_TX,PA12,FDCAN1,AF9,3V3_MCU,output,J_CAN_LOGIC,Connect to ISO1042 TXD
+THERMAL_SDA,PA8,I2C2,AF4 open-drain,3V3_MCU,bidirectional,J_TH,MLX90640 dedicated bus
+THERMAL_SCL,PA9,I2C2,AF4 open-drain,3V3_MCU,output,J_TH,Start at 400 kHz then validate 1 MHz
+ENV_SCL,PC8,I2C3,AF8 open-drain,3V3_MCU,output,J_ENV,BME688 bus
+ENV_SDA,PC9,I2C3,AF8 open-drain,3V3_MCU,bidirectional,J_ENV,BME688 bus
+SMOKE_ADC,PA0,ADC1,analog,3V3_A,input,J_SMOKE,Input must stay within 0-3.3 V
+MIC_ENV_ADC,PA1,ADC1,analog,3V3_A,input,J_MIC,Envelope only in MCU R0
+SUPPLY_12V_ADC,PA4,ADC,analog,3V3_A,input,TP_12V_SENSE,100k/22k divider
+DEBUG_TX,PA2,USART2,AF7,3V3_MCU,output,J_UART,3.3 V TTL only
+DEBUG_RX,PA3,USART2,AF7,3V3_MCU,input,J_UART,3.3 V TTL only
+SERVO_PAN_PWM,PB0,TIM3_CH3,AF2,3V3_MCU,output,J_SERVO_PAN,50 Hz pulse output
+SERVO_TILT_PWM,PB1,TIM3_CH4,AF2,3V3_MCU,output,J_SERVO_TILT,50 Hz pulse output
+FAN_CMD,PC6,GPIO or TIM,output,3V3_MCU,output,U_ACT_GATE,AND with ACT_EN_HW
+PUMP_CMD,PC7,GPIO or TIM,output,3V3_MCU,output,U_ACT_GATE,AND with ACT_EN_HW
+BUZZER_CMD,PC5,GPIO,output,3V3_MCU,output,Q_BUZZER,Alarm remains available during estop
+LED_R,PC10,GPIO,output,3V3_MCU,output,D_LED_R,Independent red LED
+LED_G,PC11,GPIO,output,3V3_MCU,output,D_LED_G,Independent green LED
+LED_B,PC12,GPIO,output,3V3_MCU,output,D_LED_B,Independent blue LED
+ESTOP_NC,PC13,EXTI,input pull-up,3V3_MCU,input,J_ESTOP,Normally closed and hardware-gated
+ACK_BUTTON,PC4,EXTI,input pull-up,3V3_MCU,input,SW_ACK,Button to ground
+MUTE_BUTTON,PC2,EXTI,input pull-up,3V3_MCU,input,SW_MUTE,Button to ground
+DOOR_INTERLOCK,PC1,EXTI,input pull-up,3V3_MCU,input,J_INTERLOCK,Normally closed
+SWDIO,PA13,SWD,AF0,3V3_MCU,bidirectional,J_SWD,Reserved
+SWCLK,PA14,SWD,AF0,3V3_MCU,input,J_SWD,Reserved
+HSE_IN,PF0,RCC,oscillator,3V3_MCU,input,Y1,16 MHz crystal
+HSE_OUT,PF1,RCC,oscillator,3V3_MCU,output,Y1,16 MHz crystal
+BOOT0,PB8,BOOT,input pulldown,3V3_MCU,input,TP_BOOT,Do not reuse on R0
+NRST,NRST,RESET,input pull-up,3V3_MCU,input,J_SWD,10k and 100nF

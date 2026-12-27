@@ -1,0 +1,18 @@
+id,category,test_item,target,method,stage,evidence
+T01,AI,火焰与烟雾测试集召回率,核心危险类别Recall>=0.95,冻结测试集离线评估,W5,metrics.json和混淆矩阵
+T02,AI,视觉误报,标准非危险干扰集FPR<=0.03,屏幕火焰/红灯/蒸汽/阳光干扰集,W5,误报案例表
+T03,融合,多模态误报抑制,相对单视觉误报下降>=50%,同一干扰集做消融实验,W6,ablation.csv
+T04,实时性,端到端告警延迟,P95<=800ms,LED时间码或高速录像测量,W6,latency.csv
+T05,主动感知,云台复核成功率,目标进入复核视场>=90%,20个方位重复实验,W6,active_scan.csv
+T06,MCU,常开采集周期抖动,关键任务P99抖动<=2ms,GPIO翻转+逻辑分析仪,W4,timing_capture
+T07,通信,CAN-FD丢包恢复,断线重连后3s内恢复且无错误动作,物理拔插和bus-off注入,W6,fault_log.csv
+T08,可靠性,AI主控失联安全降级,1s内进入MCU独立告警模式,停止主控心跳,W6,event_log.json
+T09,可靠性,连续运行,24h无崩溃无内存持续增长,压力场景和日志监控,W7,soak_test.md
+T10,功耗,平均功耗,监控态<=12W且峰值<=30W,USB/直流功率计,W7,power.csv
+T11,隐私,非事件视频留存,默认不持久化原始视频,检查存储和日志,W7,privacy_check.md
+T12,交互,人工确认闭环,确认/消音/复位均有状态反馈,黑盒操作测试,W7,ui_test.md
+T13,启动,断电重启恢复,60s内进入监控且状态一致,20次断电循环,W7,reboot.csv
+T14,演示,完整剧情成功率,连续10次演示成功>=9次,按正式脚本彩排,W8,demo_rehearsal.csv
+T15,工程,源代码与文档完整性,一键构建说明和七项交付内容齐全,从干净环境复核,W8,release_checklist.md
+T16,通信,CAN-FD DLC映射,9/14/15/17字节应用帧均按合法DLC补零且可无损裁剪,双虚拟CAN回环与边界单元测试,W3,test_can_service.py
+T17,安全,动作提案安全门,协议/超期/失联/状态/互锁/故障/重复/越界拒绝原因全覆盖,主机侧向量测试加实物错误注入,W5,action_gate_report.csv

@@ -1,0 +1,11 @@
+rail,load,typical_current_a,peak_current_a,design_margin,notes
+12V_ACT,Fan,0.25,0.8,2.0x,Verify stall current
+12V_ACT,Micro pump,0.5,1.5,1.5x,Verify startup current and flyback
+5V_SYS,Control board and modules,0.35,0.8,2.0x,Excludes servos and AI board
+3V3_MCU,STM32G474 and logic,0.08,0.15,2.0x,Includes LEDs at reduced current
+3V3_MCU,MLX90640,0.03,0.06,2.0x,Module-dependent
+3V3_MCU,BME688 and environment,0.02,0.05,2.0x,Heater profile changes current
+5V_ISO,ISO1042 bus side,0.03,0.08,2.0x,From isolated DC/DC
+5V_SERVO,Pan servo,0.15,1.2,1.5x,Measure actual stall current
+5V_SERVO,Tilt servo,0.15,1.2,1.5x,Do not stall during demo
+5V_AI,RK3588S board and USB camera,2.0,4.5,1.2x,Independent supply path

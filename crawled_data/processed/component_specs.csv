@@ -1,0 +1,8 @@
+component,role,official_capability_used,project_assumption,verification_required
+RK3588S module,AI main controller,Multi-core CPU and integrated NPU,8 GB RAM and 32 GB eMMC module,Confirm selected board interfaces and sustained thermal performance
+STM32G474,real-time safety controller,Cortex-M4 class MCU with control peripherals and FDCAN,Run FreeRTOS and independent safety state machine,Confirm exact package pinout and board routing
+MLX90640,thermal sensing,32x24 IR array over I2C,16 Hz operating mode and hotspot localization,Measure refresh stability and ambient compensation
+BME688,environment trend sensing,Gas/VOC feature plus temperature humidity pressure,Use only as anomaly trend feature,Calibrate per enclosure and never claim certified gas concentration
+RGB camera,visual sensing,UVC or MIPI video input,1080p 25 fps wide-angle module,Confirm Linux driver and low-light performance
+Digital microphone,acoustic sensing,I2S or USB audio input,16 kHz mono for anomaly classification,Measure noise floor inside enclosure
+FDCAN transceiver,controller link,Differential robust field bus,500 kbit/s nominal rate,Perform bus-off and cable fault tests
